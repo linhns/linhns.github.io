@@ -85,15 +85,14 @@
 // phone/tablet/desktop without media-query steps.
 
 // Serif heading typeface (Georgia) across content headings and list/project titles.
-// The post title and page headings are intentionally excluded so they keep minima's default (sans-serif) font.
+// The post title, page headings and post-list headings are intentionally excluded so they keep minima's default (sans-serif) font.
 .post-content h1,
 .post-content h2,
 .post-content h3,
 .post-content h4,
 .post-content h5,
 .post-content h6,
-.project-title,
-.post-list-heading {
+.project-title {
   font-family: $heading-font-family;
 }
 
