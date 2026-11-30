@@ -45,6 +45,10 @@ exclude:
   - .git/
   - .gitignore
   - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - Makefile
+  - scripts/
 # Minima-specific settings (applicable to Minima v3 and above only)
 # -----------------------------------------------------------------
 minima:
